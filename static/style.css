@@ -1,0 +1,19 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/1.5 system-ui,sans-serif;background:#f4f6f5;color:#17211d}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:16px;background:#0f5c46;color:#fff}
+header h1{font-size:1.3rem}
+main{max-width:720px;margin:auto;padding:16px;display:grid;gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+details,article,.stat{background:#fff;border:1px solid #d5ddd9;border-radius:8px;padding:16px}
+summary{cursor:pointer;font-weight:600}
+form label{display:block;margin-top:12px}
+form button{margin-top:12px}
+input,select,textarea{font:inherit;width:100%;padding:8px;border:1px solid #b9c6c0;border-radius:6px;background:#fff}
+#filters input,#filters select{width:auto;flex:1 1 140px}
+button{font:inherit;cursor:pointer;border:1px solid #0f5c46;background:#0f5c46;color:#fff;border-radius:6px;padding:6px 14px}
+button.alt{background:#fff;color:#0f5c46}
+.stat{flex:1;text-align:center}.stat b{display:block;font-size:1.6rem}
+#issues{display:grid;gap:12px}
+article{overflow-wrap:anywhere}article p{margin:6px 0}
+article small{color:#55645e}article select{width:auto}
+#message{color:#9b1c1c}#message:empty,[hidden]{display:none}

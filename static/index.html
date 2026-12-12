@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CommunityFix</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><h1>CommunityFix</h1><div id="account"></div></header>
+<main>
+  <p class="lead">Report local problems, upvote what matters and track them until they are fixed.</p>
+  <div id="stats" class="row"></div>
+  <p id="message" role="status"></p>
+
+  <details id="auth">
+    <summary>Log in or create an account</summary>
+    <form id="auth-form">
+      <label>Name (new accounts only)<input name="name" maxlength="60" autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+      <label>Password<input name="password" type="password" required minlength="8" maxlength="128" autocomplete="current-password"></label>
+      <div class="row"><button value="login">Log in</button><button value="register" class="alt">Create account</button></div>
+    </form>
+  </details>
+
+  <details id="report" hidden>
+    <summary>Report a problem</summary>
+    <form id="report-form">
+      <label>Title<input name="title" required minlength="5" maxlength="100"></label>
+      <label>Category<select name="category" id="new-category"></select></label>
+      <label>Location<input name="location" required minlength="3" maxlength="120"></label>
+      <label>Description<textarea name="description" required minlength="10" maxlength="1000" rows="4"></textarea></label>
+      <button>Submit report</button>
+    </form>
+  </details>
+
+  <form id="filters" class="row">
+    <input name="q" type="search" placeholder="Search title or place" aria-label="Search">
+    <select name="category" id="filter-category" aria-label="Category"><option value="">All categories</option></select>
+    <select name="status" aria-label="Status"><option value="">Any status</option><option value="open">Open</option><option value="in_progress">In progress</option><option value="resolved">Resolved</option></select>
+    <select name="sort" aria-label="Sort"><option value="">Newest</option><option value="votes">Most upvoted</option></select>
+  </form>
+  <div id="issues"></div>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
